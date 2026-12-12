@@ -12,11 +12,11 @@
 
 | Pull request | #2 https://github.com/encabigail/scm-lab-evidence/pull/2 |
 
-| Reviewer / review evidence | name, review type (comment/approve), date, link |
+| Reviewer / review evidence | encabigail, Comment, 12 December 2026, https://github.com/encabigail/scm-lab-evidence/pull/2 |
 
-| Merge result | merged into main, merge commit abc1234, date |
+| Merge result | Merged into main, merge commit 7434e31, 12 December 2026 |
 
 | Affected files | session2/traceability-note.md |
 
-| Verification | how you checked the acceptance criteria |
+| Verification | Checked that the file exists and contains all required traceability fields. |
 
